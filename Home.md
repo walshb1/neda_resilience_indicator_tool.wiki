@@ -1,6 +1,6 @@
 Welcome to the neda_resilience_indicator_tool wiki!
 
-**To push from droplet to Git:**\n
+**To push from droplet to Git:**  
 $ git commit -m "Put tag here" -a
 $ git push
 
