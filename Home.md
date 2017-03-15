@@ -12,14 +12,14 @@ $ ./index.js --config phl_demo/config.js --web
 $ cd ../  
 $ grunt build  
 
-**To kill and relaunch:**
-$ pm2 kill
-$ source activate resilience_model -or- . source activate resilience_model -or- . activate resilience_model
-$ pm2 start bin/www --name phl_demo
+**To kill and relaunch:**  
+$ pm2 kill  
+$ source activate resilience_model -or- . source activate resilience_model -or- . activate resilience_model  
+$ pm2 start bin/www --name phl_demo  
 
-**Config file lives at:**
-$ /etc/nginx/sites-available/phresilience.com
+**Config file lives at:**  
+$ /etc/nginx/sites-available/phresilience.com  
 
-**To test and relaunch config file:**
-$ sudo nginx -t
-$ sudo systemctl restart nginx
+**To test and relaunch config file:**  
+$ sudo nginx -t  
+$ sudo systemctl restart nginx  
