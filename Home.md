@@ -1,22 +1,16 @@
 Welcome to the neda_resilience_indicator_tool wiki!
 
 **To push from droplet to Git:**  
-$ git commit -m "Put tag here" -a
-$ git push
+$ git commit -m "Put tag here" -a  
+$ git push  
 
-**To clean:**
-
-$ cd preprocess 
-
-$ ./index.js --clean
-
-$ ./index.js --clean-web
-
-$ ./index.js --config phl_demo/config.js --web
-
-$ cd ../
-
-$ grunt build
+**To clean:**  
+$ cd preprocess   
+$ ./index.js --clean  
+$ ./index.js --clean-web  
+$ ./index.js --config phl_demo/config.js --web  
+$ cd ../  
+$ grunt build  
 
 **To kill and relaunch:**
 $ pm2 kill
